@@ -1,0 +1,89 @@
+* {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background: linear-gradient(135deg, #00d0ff, #c2f3ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .appointment-container {
+    background: #fff;
+    width: 450px;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+
+  h2 {
+    text-align: center;
+    color: #007ea7;
+    margin-bottom: 25px;
+  }
+
+  .form-group {
+    margin-bottom: 15px;
+  }
+
+  label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+  }
+
+  input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    border-color: #00d0ff;
+    box-shadow: 0 0 4px rgba(0, 208, 255, 0.4);
+  }
+
+  textarea {
+    resize: none;
+    height: 80px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #00d0ff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .btn:hover {
+    background-color: #00a4cc;
+  }
+
+  .note {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 10px;
+    color: #777;
+  }
+
+  @media (max-width: 500px) {
+    .appointment-container {
+      width: 90%;
+      padding: 20px;
+    }
+  }
